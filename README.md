@@ -1,27 +1,22 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <h1 align="center">ViraUI</h1>
-  <br />
-  <h2 align="center" style="font-weight: 500;">
-    Ship real UI at the speed of thought.
-  </h2>
-  <br />
-
+  <img src="https://viraui.dev/cover.jpg" alt="ViraUI preview" />
+  <br /><br />
+  <small>The ultimate AI-native design platform — design system, foundation, components, charts, and a toolset for agents in one stack.
+Ship real UI at the speed of thought.</small>
+  <br /><br />
+  <hr />
   <p align="center">
-    <small>A full-featured and AI-native design system built on BaseUI and modern CSS.
-Makes design engineers and agents move fast without the bloat.</small>
-    <br /><br />
-<img src="https://docs.viraui.dev/cover.jpg" alt="ViraUI preview" />
-    <br /><br />
-    <hr />
-    <a href="https://viraui.dev">Platform</a>
-    &nbsp;·&nbsp;
+    <a href="https://viraui.dev/platform/design-system">Design system</a>
+    —
+    <a href="https://viraui.dev/platform/components">Components</a>
+    —
+    <a href="https://viraui.dev/platform/ai-centric">AI Centric</a>
+    —
     <a href="https://docs.viraui.dev">Get started</a>
-    &nbsp;·&nbsp;
-    <a href="https://pro.viraui.dev">ViraUI Pro</a>
-    <hr />
   </p>
+  <hr />
 </div>
 
 <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmineblocks.com%2F1%2Fwiki%2Fimages%2F5%2F59%2FEmpty.png" height="30">
